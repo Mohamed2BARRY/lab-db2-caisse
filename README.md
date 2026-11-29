@@ -75,7 +75,7 @@ docs/
 ### 1. Récupérer le dépôt
 
 ```bash
-git clone https://github.com/<compte>/lab-db2-caisse.git
+git clone https://github.com/Mohamed2BARRY/lab-db2-caisse.git
 cd lab-db2-caisse
 ```
 
