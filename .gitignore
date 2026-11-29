@@ -1,0 +1,15 @@
+# Secrets locaux
+.env
+
+# Journaux d'execution des scripts SQL
+logs/
+
+# Pilotes JDBC IBM : non redistribuables, a recuperer dans le conteneur
+*.jar
+
+# Jobs Talaxie construits (Build Job) : ils embarquent le pilote IBM
+talaxie/build/
+*_0.1.zip
+
+# macOS
+.DS_Store

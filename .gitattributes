@@ -1,0 +1,5 @@
+# Les scripts doivent garder des fins de ligne Unix, y compris si le
+# depot est clone sous Windows : bash et le CLP Db2 refusent les CRLF.
+*.sh  text eol=lf
+*.sql text eol=lf
+*.yml text eol=lf
